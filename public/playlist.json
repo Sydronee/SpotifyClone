@@ -1,42 +1,1810 @@
 [
   {
     "id": "1",
-    "title": "Summer Breeze",
-    "artist": "SoundHelix",
-    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
-    "cover": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=300&auto=format&fit=crop",
-    "duration": "6:12"
+    "title": "100 Bad Days",
+    "artist": "AJR",
+    "url": "songs/100%20Bad%20Days%20-%20AJR.mp3",
+    "cover": "covers/100 Bad Days.jpg",
+    "duration": "3:37"
   },
   {
     "id": "2",
-    "title": "Midnight Groove",
-    "artist": "SoundHelix",
-    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
-    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=300&auto=format&fit=crop",
-    "duration": "7:05"
+    "title": "1992",
+    "artist": "YNG Martyr",
+    "url": "songs/1992%20-%20YNG%20Martyr.mp3",
+    "cover": "covers/1992.jpg",
+    "duration": "1:51"
   },
   {
     "id": "3",
-    "title": "Urban Chillout",
-    "artist": "SoundHelix",
-    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
-    "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=300&auto=format&fit=crop",
-    "duration": "5:44"
+    "title": "21 Guns",
+    "artist": "Green Day",
+    "url": "songs/21%20Guns%20-%20Green%20Day.mp3",
+    "cover": "covers/21 Guns.jpg",
+    "duration": "5:22"
   },
   {
     "id": "4",
-    "title": "Retro Waves",
-    "artist": "SoundHelix",
-    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
-    "cover": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=300&auto=format&fit=crop",
-    "duration": "5:02"
+    "title": "34+35",
+    "artist": "Ariana Grande",
+    "url": "songs/3435%20-%20Ariana%20Grande.mp3",
+    "cover": "covers/3435.jpg",
+    "duration": "2:53"
   },
   {
     "id": "5",
-    "title": "Lofi Sunset",
-    "artist": "SoundHelix",
-    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
-    "cover": "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=300&auto=format&fit=crop",
-    "duration": "5:38"
+    "title": "7 Years",
+    "artist": "Lukas Graham",
+    "url": "songs/7%20Years%20-%20Lukas%20Graham.mp3",
+    "cover": "covers/7 Years.jpg",
+    "duration": "3:58"
+  },
+  {
+    "id": "6",
+    "title": "911",
+    "artist": "Trevor Daniel",
+    "url": "songs/911%20-%20Trevor%20Daniel.mp3",
+    "cover": "covers/911.jpg",
+    "duration": "2:33"
+  },
+  {
+    "id": "7",
+    "title": "A Sky Full of Stars",
+    "artist": "Coldplay",
+    "url": "songs/A%20Sky%20Full%20of%20Stars%20-%20Coldplay.mp3",
+    "cover": "covers/A Sky Full of Stars.jpg",
+    "duration": "4:34"
+  },
+  {
+    "id": "8",
+    "title": "After Dark",
+    "artist": "Mr.Kitty",
+    "url": "songs/After%20Dark%20-%20Mr.Kitty.mp3",
+    "cover": "covers/After Dark.jpg",
+    "duration": "4:17"
+  },
+  {
+    "id": "9",
+    "title": "Ainsi bas la vida",
+    "artist": "Indila",
+    "url": "songs/Ainsi%20bas%20la%20vida%20-%20Indila.mp3",
+    "cover": "covers/Ainsi bas la vida.jpg",
+    "duration": "3:34"
+  },
+  {
+    "id": "10",
+    "title": "All Around The World (La La La)",
+    "artist": "R3HAB, A Touch Of Class",
+    "url": "songs/All%20Around%20The%20World%20La%20La%20La%20-%20R3HAB%20A%20Touch%20Of%20Class.mp3",
+    "cover": "covers/All Around The World La La La.jpg",
+    "duration": "3:35"
+  },
+  {
+    "id": "11",
+    "title": "All Night",
+    "artist": "Icona Pop",
+    "url": "songs/All%20Night%20-%20Icona%20Pop.mp3",
+    "cover": "covers/All Night.jpg",
+    "duration": "3:07"
+  },
+  {
+    "id": "12",
+    "title": "All Night",
+    "artist": "mishlawi",
+    "url": "songs/All%20Night%20-%20mishlawi.mp3",
+    "cover": "covers/All Night.jpg",
+    "duration": "3:19"
+  },
+  {
+    "id": "13",
+    "title": "All Star",
+    "artist": "Smash Mouth",
+    "url": "songs/All%20Star%20-%20Smash%20Mouth.mp3",
+    "cover": "covers/All Star.jpg",
+    "duration": "3:21"
+  },
+  {
+    "id": "14",
+    "title": "All the Way (I Believe In Steve)",
+    "artist": "Jacksepticeye, The Gregory Brothers",
+    "url": "songs/All%20the%20Way%20I%20Believe%20In%20Steve%20-%20Jacksepticeye%20The%20Gregory%20Brothers.mp3",
+    "cover": "covers/All the Way I Believe In Steve.jpg",
+    "duration": "2:48"
+  },
+  {
+    "id": "15",
+    "title": "Alone",
+    "artist": "Marshmello",
+    "url": "songs/Alone%20-%20Marshmello.mp3",
+    "cover": "covers/Alone.jpg",
+    "duration": "4:37"
+  },
+  {
+    "id": "16",
+    "title": "Always Forever",
+    "artist": "Cults",
+    "url": "songs/Always%20Forever%20-%20Cults.mp3",
+    "cover": "covers/Always Forever.jpg",
+    "duration": "3:45"
+  },
+  {
+    "id": "17",
+    "title": "Amend",
+    "artist": "j^p^n",
+    "url": "songs/Amend%20-%20jpn.mp3",
+    "cover": "covers/Amend.jpg",
+    "duration": "1:44"
+  },
+  {
+    "id": "18",
+    "title": "Animals",
+    "artist": "Maroon 5",
+    "url": "songs/Animals%20-%20Maroon%205.mp3",
+    "cover": "covers/Animals.jpg",
+    "duration": "3:49"
+  },
+  {
+    "id": "19",
+    "title": "Animals",
+    "artist": "Martin Garrix",
+    "url": "songs/Animals%20-%20Martin%20Garrix.mp3",
+    "cover": "covers/Animals.jpg",
+    "duration": "3:07"
+  },
+  {
+    "id": "20",
+    "title": "As the World Caves In",
+    "artist": "Matt Maltese",
+    "url": "songs/As%20the%20World%20Caves%20In%20-%20Matt%20Maltese.mp3",
+    "cover": "covers/As the World Caves In.jpg",
+    "duration": "3:34"
+  },
+  {
+    "id": "21",
+    "title": "Ashes",
+    "artist": "Stellar",
+    "url": "songs/Ashes%20-%20Stellar.mp3",
+    "cover": "covers/Ashes.jpg",
+    "duration": "2:46"
+  },
+  {
+    "id": "22",
+    "title": "Astronaut In The Ocean",
+    "artist": "Masked Wolf",
+    "url": "songs/Astronaut%20In%20The%20Ocean%20-%20Masked%20Wolf.mp3",
+    "cover": "covers/Astronaut In The Ocean.jpg",
+    "duration": "2:12"
+  },
+  {
+    "id": "23",
+    "title": "At Least It Was Here (\"Community\" Main Title) [Full Length Version]",
+    "artist": "The 88",
+    "url": "songs/At%20Least%20It%20Was%20Here%20Community%20Main%20Title%20Full%20Length%20Version%20-%20The%2088.mp3",
+    "cover": "covers/At Least It Was Here Community Main Title Full Length Version.jpg",
+    "duration": "2:49"
+  },
+  {
+    "id": "24",
+    "title": "BIG SHOT",
+    "artist": "Toby Fox",
+    "url": "songs/BIG%20SHOT%20-%20Toby%20Fox.mp3",
+    "cover": "covers/BIG SHOT.jpg",
+    "duration": "2:26"
+  },
+  {
+    "id": "25",
+    "title": "Bad Liar",
+    "artist": "Imagine Dragons",
+    "url": "songs/Bad%20Liar%20-%20Imagine%20Dragons.mp3",
+    "cover": "covers/Bad Liar.jpg",
+    "duration": "4:20"
+  },
+  {
+    "id": "26",
+    "title": "Bad Piggies Drip",
+    "artist": "Sardine Slayer",
+    "url": "songs/Bad%20Piggies%20Drip%20-%20Sardine%20Slayer.mp3",
+    "cover": "covers/Bad Piggies Drip.jpg",
+    "duration": "2:52"
+  },
+  {
+    "id": "27",
+    "title": "Bang!",
+    "artist": "AJR",
+    "url": "songs/Bang%20-%20AJR.mp3",
+    "cover": "covers/Bang.jpg",
+    "duration": "2:46"
+  },
+  {
+    "id": "28",
+    "title": "Bangarang (feat. Sirah)",
+    "artist": "Skrillex, Sirah",
+    "url": "songs/Bangarang%20feat.%20Sirah%20-%20Skrillex%20Sirah.mp3",
+    "cover": "covers/Bangarang feat Sirah.jpg",
+    "duration": "3:38"
+  },
+  {
+    "id": "29",
+    "title": "Bars No Jutsu",
+    "artist": "Louis Capone",
+    "url": "songs/Bars%20No%20Jutsu%20-%20Louis%20Capone.mp3",
+    "cover": "covers/Bars No Jutsu.jpg",
+    "duration": "2:30"
+  },
+  {
+    "id": "30",
+    "title": "Bassthoven",
+    "artist": "Kyle Exum, Shawn Wasabi",
+    "url": "songs/Bassthoven%20-%20Kyle%20Exum%20Shawn%20Wasabi.mp3",
+    "cover": "covers/Bassthoven.jpg",
+    "duration": "5:39"
+  },
+  {
+    "id": "31",
+    "title": "Battle Against A True Hero",
+    "artist": "Toby Fox",
+    "url": "songs/Battle%20Against%20A%20True%20Hero%20-%20Toby%20Fox.mp3",
+    "cover": "covers/Battle Against A True Hero.jpg",
+    "duration": "2:36"
+  },
+  {
+    "id": "32",
+    "title": "Battle Royale feat. Panther - VIP Mix",
+    "artist": "Apashe, Panther",
+    "url": "songs/Battle%20Royale%20feat.%20Panther%20-%20VIP%20Mix%20-%20ApashePanther.mp3",
+    "cover": "covers/Battle Royale feat Panther - VIP Mix.jpg",
+    "duration": "3:34"
+  },
+  {
+    "id": "33",
+    "title": "Big Dawgs",
+    "artist": "Hanumankind, Kalmi",
+    "url": "songs/Big%20Dawgs%20-%20Hanumankind%20Kalmi.mp3",
+    "cover": "covers/Big Dawgs.jpg",
+    "duration": "3:10"
+  },
+  {
+    "id": "34",
+    "title": "Big Iron",
+    "artist": "Marty Robbins",
+    "url": "songs/Big%20Iron%20-%20Marty%20Robbins.mp3",
+    "cover": "covers/Big Iron.jpg",
+    "duration": "3:57"
+  },
+  {
+    "id": "35",
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "url": "songs/Blank%20Space%20-%20Taylor%20Swift.mp3",
+    "cover": "covers/Blank Space.jpg",
+    "duration": "3:51"
+  },
+  {
+    "id": "36",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "url": "songs/Blinding%20Lights%20-%20The%20Weeknd.mp3",
+    "cover": "covers/Blinding Lights.jpg",
+    "duration": "3:23"
+  },
+  {
+    "id": "37",
+    "title": "Blue Bird (From \"Naruto Shippuden\")",
+    "artist": "Akano",
+    "url": "songs/Blue%20Bird%20From%20Naruto%20Shippuden%20-%20Akano.mp3",
+    "cover": "covers/Blue Bird From Naruto Shippuden.jpg",
+    "duration": "1:40"
+  },
+  {
+    "id": "38",
+    "title": "Bones",
+    "artist": "Imagine Dragons",
+    "url": "songs/Bones%20-%20Imagine%20Dragons.mp3",
+    "cover": "covers/Bones.jpg",
+    "duration": "2:45"
+  },
+  {
+    "id": "39",
+    "title": "Boom Boom Boom Boom Boom Boom Boom Boom Boom Boom Boom Boom Boom",
+    "artist": "Dan Bull",
+    "url": "songs/Boom%20Boom%20Boom%20Boom%20Boom%20Boom%20Boom%20Boom%20Boom%20Boom%20Boom%20Boom%20Boom%20-%20Dan%20Bull.mp3",
+    "cover": "covers/Boom Boom Boom Boom Boom Boom Boom Boom Boom Boom Boom Boom Boom.jpg",
+    "duration": "2:37"
+  },
+  {
+    "id": "40",
+    "title": "Boulevard of Broken Dreams",
+    "artist": "Green Day",
+    "url": "songs/Boulevard%20of%20Broken%20Dreams%20-%20Green%20Day.mp3",
+    "cover": "covers/Boulevard of Broken Dreams.jpg",
+    "duration": "4:20"
+  },
+  {
+    "id": "41",
+    "title": "Boy",
+    "artist": "Shao Dow",
+    "url": "songs/Boy%20-%20Shao%20Dow.mp3",
+    "cover": "covers/Boy.jpg",
+    "duration": "3:12"
+  },
+  {
+    "id": "42",
+    "title": "Boyz Crazy Medley",
+    "artist": "Sev'ral Timez",
+    "url": "songs/Boyz%20Crazy%20Medley%20-%20Sevral%20Timez.mp3",
+    "cover": "covers/Boyz Crazy Medley.jpg",
+    "duration": "2:00"
+  },
+  {
+    "id": "43",
+    "title": "Bum Bum Tam Tam",
+    "artist": "MC Fioti, Future, J Balvin, Stefflon Don, Juan Magán",
+    "url": "songs/Bum%20Bum%20Tam%20Tam%20-%20MC%20FiotiFutureJ%20BalvinStefflon%20DonJuan%20Magn.mp3",
+    "cover": "covers/Bum Bum Tam Tam.jpg",
+    "duration": "3:36"
+  },
+  {
+    "id": "44",
+    "title": "Burn the House Down",
+    "artist": "AJR",
+    "url": "songs/Burn%20the%20House%20Down%20-%20AJR.mp3",
+    "cover": "covers/Burn the House Down.jpg",
+    "duration": "3:32"
+  },
+  {
+    "id": "45",
+    "title": "Cake By The Ocean",
+    "artist": "DNCE",
+    "url": "songs/Cake%20By%20The%20Ocean%20-%20DNCE.mp3",
+    "cover": "covers/Cake By The Ocean.jpg",
+    "duration": "3:39"
+  },
+  {
+    "id": "46",
+    "title": "Candy Shop",
+    "artist": "50 Cent, Olivia",
+    "url": "songs/Candy%20Shop%20-%2050%20CentOlivia.mp3",
+    "cover": "covers/Candy Shop.jpg",
+    "duration": "3:31"
+  },
+  {
+    "id": "47",
+    "title": "Can't Feel My Face",
+    "artist": "The Weeknd",
+    "url": "songs/Cant%20Feel%20My%20Face%20-%20The%20Weeknd.mp3",
+    "cover": "covers/Cant Feel My Face.jpg",
+    "duration": "3:35"
+  },
+  {
+    "id": "48",
+    "title": "Can't Pretend",
+    "artist": "Tom Odell",
+    "url": "songs/Cant%20Pretend%20-%20Tom%20Odell.mp3",
+    "cover": "covers/Cant Pretend.jpg",
+    "duration": "3:39"
+  },
+  {
+    "id": "49",
+    "title": "Centuries",
+    "artist": "Fall Out Boy",
+    "url": "songs/Centuries%20-%20Fall%20Out%20Boy.mp3",
+    "cover": "covers/Centuries.jpg",
+    "duration": "3:49"
+  },
+  {
+    "id": "50",
+    "title": "Chandelier",
+    "artist": "Sia",
+    "url": "songs/Chandelier%20-%20Sia.mp3",
+    "cover": "covers/Chandelier.jpg",
+    "duration": "3:36"
+  },
+  {
+    "id": "51",
+    "title": "Chlorine",
+    "artist": "Twenty One Pilots",
+    "url": "songs/Chlorine%20-%20Twenty%20One%20Pilots.mp3",
+    "cover": "covers/Chlorine.jpg",
+    "duration": "5:23"
+  },
+  {
+    "id": "52",
+    "title": "Chug Jug With You",
+    "artist": "Rok Nardin",
+    "url": "songs/Chug%20Jug%20With%20You%20-%20Rok%20Nardin.mp3",
+    "cover": "covers/Chug Jug With You.jpg",
+    "duration": "1:10"
+  },
+  {
+    "id": "53",
+    "title": "City Boys",
+    "artist": "Burna Boy",
+    "url": "songs/City%20Boys%20-%20Burna%20Boy.mp3",
+    "cover": "covers/City Boys.jpg",
+    "duration": "2:33"
+  },
+  {
+    "id": "54",
+    "title": "Coco",
+    "artist": "pewdiepie",
+    "url": "songs/Coco%20-%20pewdiepie.mp3",
+    "cover": "covers/Coco.jpg",
+    "duration": "3:54"
+  },
+  {
+    "id": "55",
+    "title": "Colour",
+    "artist": "MNEK, Hailee Steinfeld",
+    "url": "songs/Colour%20-%20MNEK%20Hailee%20Steinfeld.mp3",
+    "cover": "covers/Colour.jpg",
+    "duration": "3:28"
+  },
+  {
+    "id": "56",
+    "title": "Come and Get Your Love - Single Version",
+    "artist": "Redbone",
+    "url": "songs/Come%20and%20Get%20Your%20Love%20-%20Single%20Version%20-%20Redbone.mp3",
+    "cover": "covers/Come and Get Your Love - Single Version.jpg",
+    "duration": "3:27"
+  },
+  {
+    "id": "57",
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "url": "songs/Counting%20Stars%20-%20OneRepublic.mp3",
+    "cover": "covers/Counting Stars.jpg",
+    "duration": "4:43"
+  },
+  {
+    "id": "58",
+    "title": "Crab Rave",
+    "artist": "Noisestorm",
+    "url": "songs/Crab%20Rave%20-%20Noisestorm.mp3",
+    "cover": "covers/Crab Rave.jpg",
+    "duration": "2:45"
+  },
+  {
+    "id": "59",
+    "title": "DANCE!",
+    "artist": "1nonly, Ciscaux, Wassup Rocker",
+    "url": "songs/DANCE%20-%201nonly%20Ciscaux%20Wassup%20Rocker.mp3",
+    "cover": "covers/DANCE.jpg",
+    "duration": "2:39"
+  },
+  {
+    "id": "60",
+    "title": "Dancin’",
+    "artist": "CG5",
+    "url": "songs/Dancin%20-%20CG5.mp3",
+    "cover": "covers/Dancin.jpg",
+    "duration": "3:36"
+  },
+  {
+    "id": "61",
+    "title": "Dancing with my phone",
+    "artist": "HYBS",
+    "url": "songs/Dancing%20with%20my%20phone%20-%20HYBS.mp3",
+    "cover": "covers/Dancing with my phone.jpg",
+    "duration": "3:24"
+  },
+  {
+    "id": "62",
+    "title": "Die Young",
+    "artist": "Kesha",
+    "url": "songs/Die%20Young%20-%20Kesha.mp3",
+    "cover": "covers/Die Young.jpg",
+    "duration": "3:40"
+  },
+  {
+    "id": "63",
+    "title": "Discord",
+    "artist": "The Living Tombstone, Eurobeat Brony",
+    "url": "songs/Discord%20-%20The%20Living%20Tombstone%20Eurobeat%20Brony.mp3",
+    "cover": "covers/Discord.jpg",
+    "duration": "3:13"
+  },
+  {
+    "id": "64",
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "url": "songs/Dont%20Stop%20Me%20Now%20-%20Queen.mp3",
+    "cover": "covers/Dont Stop Me Now.jpg",
+    "duration": "3:30"
+  },
+  {
+    "id": "65",
+    "title": "Don't You Need Somebody",
+    "artist": "RedOne, Enrique Iglesias, R. City, Serayah, Shaggy",
+    "url": "songs/Dont%20You%20Need%20Somebody%20-%20RedOne%20Enrique%20Iglesias%20R.%20City%20Serayah%20Shaggy.mp3",
+    "cover": "covers/Dont You Need Somebody.jpg",
+    "duration": "3:53"
+  },
+  {
+    "id": "66",
+    "title": "Drag Me Down",
+    "artist": "One Direction",
+    "url": "songs/Drag%20Me%20Down%20-%20One%20Direction.mp3",
+    "cover": "covers/Drag Me Down.jpg",
+    "duration": "3:13"
+  },
+  {
+    "id": "67",
+    "title": "Drag Me Down",
+    "artist": "Twenty One Two",
+    "url": "songs/Drag%20Me%20Down%20-%20Twenty%20One%20Two.mp3",
+    "cover": "covers/Drag Me Down.jpg",
+    "duration": "2:50"
+  },
+  {
+    "id": "68",
+    "title": "Electric Love",
+    "artist": "BØRNS",
+    "url": "songs/Electric%20Love%20-%20BRNS.mp3",
+    "cover": "covers/Electric Love.jpg",
+    "duration": "3:37"
+  },
+  {
+    "id": "69",
+    "title": "Enemy - From the series Arcane League of Legends",
+    "artist": "Imagine Dragons, Arcane, League of Legends",
+    "url": "songs/Enemy%20-%20From%20the%20series%20Arcane%20League%20of%20Legends%20-%20Imagine%20Dragons%20Arcane%20League%20of%20Legends.mp3",
+    "cover": "covers/Enemy - From the series Arcane League of Legends.jpg",
+    "duration": "3:33"
+  },
+  {
+    "id": "70",
+    "title": "Enemy (with JID) - from the series Arcane League of Legends",
+    "artist": "Imagine Dragons, JID, Arcane, League of Legends",
+    "url": "songs/Enemy%20with%20JID%20-%20from%20the%20series%20Arcane%20League%20of%20Legends%20-%20Imagine%20DragonsJIDArcaneLeague%20of%20Legends.mp3",
+    "cover": "covers/Enemy with JID - from the series Arcane League of Legends.jpg",
+    "duration": "3:33"
+  },
+  {
+    "id": "71",
+    "title": "Everything Black",
+    "artist": "Unlike Pluto, Mike Taylor, UPxMT",
+    "url": "songs/Everything%20Black%20-%20Unlike%20Pluto%20Mike%20Taylor%20UPxMT.mp3",
+    "cover": "covers/Everything Black.jpg",
+    "duration": "3:49"
+  },
+  {
+    "id": "72",
+    "title": "Fallen Kingdom",
+    "artist": "Abtmelody",
+    "url": "songs/Fallen%20Kingdom%20-%20Abtmelody.mp3",
+    "cover": "covers/Fallen Kingdom.jpg",
+    "duration": "4:05"
+  },
+  {
+    "id": "73",
+    "title": "Fallen Kingdom",
+    "artist": "Captainsparklez, Tryhardninja",
+    "url": "songs/Fallen%20Kingdom%20-%20Captainsparklez%20Tryhardninja.mp3",
+    "cover": "covers/Fallen Kingdom.jpg",
+    "duration": "4:47"
+  },
+  {
+    "id": "74",
+    "title": "Falling for U",
+    "artist": "Peachy!, mxmtoon",
+    "url": "songs/Falling%20for%20U%20-%20Peachy%20mxmtoon.mp3",
+    "cover": "covers/Falling for U.jpg",
+    "duration": "2:06"
+  },
+  {
+    "id": "75",
+    "title": "Fireflies",
+    "artist": "Owl City",
+    "url": "songs/Fireflies%20-%20Owl%20City.mp3",
+    "cover": "covers/Fireflies.jpg",
+    "duration": "3:48"
+  },
+  {
+    "id": "76",
+    "title": "Firework",
+    "artist": "Katy Perry",
+    "url": "songs/Firework%20-%20Katy%20Perry.mp3",
+    "cover": "covers/Firework.jpg",
+    "duration": "3:48"
+  },
+  {
+    "id": "77",
+    "title": "Five More Hours",
+    "artist": "Deorro, Chris Brown",
+    "url": "songs/Five%20More%20Hours%20-%20Deorro%20Chris%20Brown.mp3",
+    "cover": "covers/Five More Hours.jpg",
+    "duration": "3:31"
+  },
+  {
+    "id": "78",
+    "title": "Five Nights at Freddy's",
+    "artist": "The Living Tombstone",
+    "url": "songs/Five%20Nights%20at%20Freddys%20-%20The%20Living%20Tombstone.mp3",
+    "cover": "covers/Five Nights at Freddys.jpg",
+    "duration": "2:57"
+  },
+  {
+    "id": "79",
+    "title": "Flat Earth",
+    "artist": "Clown Core",
+    "url": "songs/Flat%20Earth%20-%20Clown%20Core.mp3",
+    "cover": "covers/Flat Earth.jpg",
+    "duration": "1:35"
+  },
+  {
+    "id": "80",
+    "title": "Fly Me To The Moon",
+    "artist": "Frank Sinatra",
+    "url": "songs/Fly%20Me%20To%20The%20Moon%20-%20Frank%20Sinatra.mp3",
+    "cover": "covers/Fly Me To The Moon.jpg",
+    "duration": "2:27"
+  },
+  {
+    "id": "81",
+    "title": "GOTHAM",
+    "artist": "TOKYO’S REVENGE",
+    "url": "songs/GOTHAM%20-%20TOKYOS%20REVENGE.mp3",
+    "cover": "covers/GOTHAM.jpg",
+    "duration": "2:14"
+  },
+  {
+    "id": "82",
+    "title": "Gangnam Style (강남스타일)",
+    "artist": "PSY",
+    "url": "songs/Gangnam%20Style%20-%20PSY.mp3",
+    "cover": "covers/Gangnam Style 강남스타일.jpg",
+    "duration": "3:39"
+  },
+  {
+    "id": "83",
+    "title": "Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]",
+    "artist": "Daft Punk, Pharrell Williams, Nile Rodgers",
+    "url": "songs/Get%20Lucky%20Radio%20Edit%20feat.%20Pharrell%20Williams%20and%20Nile%20Rodgers%20-%20Daft%20Punk%20Pharrell%20Williams%20Nile%20Rodgers.mp3",
+    "cover": "covers/Get Lucky Radio Edit feat Pharrell Williams and Nile Rodgers.jpg",
+    "duration": "4:08"
+  },
+  {
+    "id": "84",
+    "title": "Glitter & Gold",
+    "artist": "Barns Courtney",
+    "url": "songs/Glitter%20Gold%20-%20Barns%20Courtney.mp3",
+    "cover": "covers/Glitter  Gold.jpg",
+    "duration": "2:56"
+  },
+  {
+    "id": "85",
+    "title": "Good Feeling",
+    "artist": "Flo Rida",
+    "url": "songs/Good%20Feeling%20-%20Flo%20Rida.mp3",
+    "cover": "covers/Good Feeling.jpg",
+    "duration": "4:07"
+  },
+  {
+    "id": "86",
+    "title": "Good Person",
+    "artist": "TheOdd1sOut, Roomie",
+    "url": "songs/Good%20Person%20-%20TheOdd1sOut%20Roomie.mp3",
+    "cover": "covers/Good Person.jpg",
+    "duration": "3:32"
+  },
+  {
+    "id": "87",
+    "title": "Goosebumps - Remix",
+    "artist": "Travis Scott, HVME",
+    "url": "songs/Goosebumps%20-%20Remix%20-%20Travis%20Scott%20HVME.mp3",
+    "cover": "covers/Goosebumps - Remix.jpg",
+    "duration": "2:44"
+  },
+  {
+    "id": "88",
+    "title": "Goosebumps",
+    "artist": "Travis Scott, Kendrick Lamar",
+    "url": "songs/Goosebumps%20-%20Travis%20ScottKendrick%20Lamar.mp3",
+    "cover": "covers/Goosebumps.jpg",
+    "duration": "4:07"
+  },
+  {
+    "id": "89",
+    "title": "Gravity Falls Main Theme (From \"Gravity Falls\")",
+    "artist": "Geek Music",
+    "url": "songs/Gravity%20Falls%20Main%20Theme%20From%20Gravity%20Falls%20-%20Geek%20Music.mp3",
+    "cover": "covers/Gravity Falls Main Theme From Gravity Falls.jpg",
+    "duration": "2:17"
+  },
+  {
+    "id": "90",
+    "title": "Happier",
+    "artist": "Marshmello, Bastille",
+    "url": "songs/Happier%20-%20Marshmello%20Bastille.mp3",
+    "cover": "covers/Happier.jpg",
+    "duration": "3:38"
+  },
+  {
+    "id": "91",
+    "title": "Heat Waves",
+    "artist": "Glass Animals",
+    "url": "songs/Heat%20Waves%20-%20Glass%20Animals.mp3",
+    "cover": "covers/Heat Waves.jpg",
+    "duration": "2:55"
+  },
+  {
+    "id": "92",
+    "title": "Heathens",
+    "artist": "Twenty One Pilots",
+    "url": "songs/Heathens%20-%20Twenty%20One%20Pilots.mp3",
+    "cover": "covers/Heathens.jpg",
+    "duration": "3:13"
+  },
+  {
+    "id": "93",
+    "title": "Help! Oh Well...",
+    "artist": "SomeThingElseyt",
+    "url": "songs/Help%20Oh%20Well...%20-%20SomeThingElseyt.mp3",
+    "cover": "covers/Help Oh Well.jpg",
+    "duration": "3:44"
+  },
+  {
+    "id": "94",
+    "title": "Hey Brother",
+    "artist": "Avicii",
+    "url": "songs/Hey%20Brother%20-%20Avicii.mp3",
+    "cover": "covers/Hey Brother.jpg",
+    "duration": "4:18"
+  },
+  {
+    "id": "95",
+    "title": "Homage",
+    "artist": "Mild High Club",
+    "url": "songs/Homage%20-%20Mild%20High%20Club.mp3",
+    "cover": "covers/Homage.jpg",
+    "duration": "2:57"
+  },
+  {
+    "id": "96",
+    "title": "Honeypie",
+    "artist": "JAWNY",
+    "url": "songs/Honeypie%20-%20JAWNY.mp3",
+    "cover": "covers/Honeypie.jpg",
+    "duration": "2:17"
+  },
+  {
+    "id": "97",
+    "title": "Human",
+    "artist": "Rag'n'Bone Man",
+    "url": "songs/Human%20-%20RagnBone%20Man.mp3",
+    "cover": "covers/Human.jpg",
+    "duration": "3:20"
+  },
+  {
+    "id": "98",
+    "title": "I Am A Gummy Bear - The Gummy Bear Song",
+    "artist": "Gummibär",
+    "url": "songs/I%20Am%20A%20Gummy%20Bear%20-%20The%20Gummy%20Bear%20Song%20-%20Gummibr.mp3",
+    "cover": "covers/I Am A Gummy Bear - The Gummy Bear Song.jpg",
+    "duration": "3:10"
+  },
+  {
+    "id": "99",
+    "title": "I Don't Wanna Be Free",
+    "artist": "Markiplier, The Gregory Brothers",
+    "url": "songs/I%20Dont%20Wanna%20Be%20Free%20-%20Markiplier%20The%20Gregory%20Brothers.mp3",
+    "cover": "covers/I Dont Wanna Be Free.jpg",
+    "duration": "2:22"
+  },
+  {
+    "id": "100",
+    "title": "I Got You (I Feel Good)",
+    "artist": "James Brown & The Famous Flames",
+    "url": "songs/I%20Got%20You%20I%20Feel%20Good%20-%20James%20Brown%20The%20Famous%20Flames.mp3",
+    "cover": "covers/I Got You I Feel Good.jpg",
+    "duration": "2:45"
+  },
+  {
+    "id": "101",
+    "title": "I See a Dreamer",
+    "artist": "CG5",
+    "url": "songs/I%20See%20a%20Dreamer%20-%20CG5.mp3",
+    "cover": "covers/I See a Dreamer.jpg",
+    "duration": "3:10"
+  },
+  {
+    "id": "102",
+    "title": "IDGAF (with blackbear)",
+    "artist": "BoyWithUke, blackbear",
+    "url": "songs/IDGAF%20with%20blackbear%20-%20BoyWithUke%20blackbear.mp3",
+    "cover": "covers/IDGAF with blackbear.jpg",
+    "duration": "2:26"
+  },
+  {
+    "id": "103",
+    "title": "INDUSTRY BABY (feat. Jack Harlow)",
+    "artist": "Lil Nas X, Jack Harlow",
+    "url": "songs/INDUSTRY%20BABY%20feat.%20Jack%20Harlow%20-%20Lil%20Nas%20XJack%20Harlow.mp3",
+    "cover": "covers/INDUSTRY BABY feat Jack Harlow.jpg",
+    "duration": "3:55"
+  },
+  {
+    "id": "104",
+    "title": "I'm Something Else",
+    "artist": "SomeThingElseyt",
+    "url": "songs/Im%20Something%20Else%20-%20SomeThingElseyt.mp3",
+    "cover": "covers/Im Something Else.jpg",
+    "duration": "2:23"
+  },
+  {
+    "id": "105",
+    "title": "Immortals - From \"Big Hero 6”",
+    "artist": "Fall Out Boy",
+    "url": "songs/Immortals%20-%20From%20Big%20Hero%206%20-%20Fall%20Out%20Boy.mp3",
+    "cover": "covers/Immortals - From Big Hero 6.jpg",
+    "duration": "3:15"
+  },
+  {
+    "id": "106",
+    "title": "Iron",
+    "artist": "Woodkid",
+    "url": "songs/Iron%20-%20Woodkid.mp3",
+    "cover": "covers/Iron.jpg",
+    "duration": "3:23"
+  },
+  {
+    "id": "107",
+    "title": "I've Got a Bone",
+    "artist": "Dan Bull",
+    "url": "songs/Ive%20Got%20a%20Bone%20-%20Dan%20Bull.mp3",
+    "cover": "covers/Ive Got a Bone.jpg",
+    "duration": "4:17"
+  },
+  {
+    "id": "108",
+    "title": "I've Gotta Be Me - 2016 Remaster",
+    "artist": "Sammy Davis Jr.",
+    "url": "songs/Ive%20Gotta%20Be%20Me%20-%202016%20Remaster%20-%20Sammy%20Davis%20Jr..mp3",
+    "cover": "covers/Ive Gotta Be Me - 2016 Remaster.jpg",
+    "duration": "2:54"
+  },
+  {
+    "id": "109",
+    "title": "Jetpack Joyride Main Theme",
+    "artist": "Halfbrick",
+    "url": "songs/Jetpack%20Joyride%20Main%20Theme%20-%20Halfbrick.mp3",
+    "cover": "covers/Jetpack Joyride Main Theme.jpg",
+    "duration": "2:17"
+  },
+  {
+    "id": "110",
+    "title": "Kill This Love",
+    "artist": "BLACKPINK",
+    "url": "songs/Kill%20This%20Love%20-%20BLACKPINK.mp3",
+    "cover": "covers/Kill This Love.jpg",
+    "duration": "3:10"
+  },
+  {
+    "id": "111",
+    "title": "Legends",
+    "artist": "Juice WRLD",
+    "url": "songs/Legends%20-%20Juice%20WRLD.mp3",
+    "cover": "covers/Legends.jpg",
+    "duration": "3:11"
+  },
+  {
+    "id": "112",
+    "title": "Levitating (feat. DaBaby)",
+    "artist": "Dua Lipa, DaBaby",
+    "url": "songs/Levitating%20feat.%20DaBaby%20-%20Dua%20Lipa%20DaBaby.mp3",
+    "cover": "covers/Levitating feat DaBaby.jpg",
+    "duration": "3:50"
+  },
+  {
+    "id": "113",
+    "title": "Life By The Sea",
+    "artist": "Tubbo, CG5",
+    "url": "songs/Life%20By%20The%20Sea%20-%20Tubbo%20CG5.mp3",
+    "cover": "covers/Life By The Sea.jpg",
+    "duration": "4:07"
+  },
+  {
+    "id": "114",
+    "title": "Life Is Fun",
+    "artist": "Boyinaband, TheOdd1sOut",
+    "url": "songs/Life%20Is%20Fun%20-%20Boyinaband%20TheOdd1sOut.mp3",
+    "cover": "covers/Life Is Fun.jpg",
+    "duration": "4:00"
+  },
+  {
+    "id": "115",
+    "title": "Lifelight (From \"Super Smash Bros. Ultimate\")",
+    "artist": "Akano",
+    "url": "songs/Lifelight%20From%20Super%20Smash%20Bros.%20Ultimate%20-%20Akano.mp3",
+    "cover": "covers/Lifelight From Super Smash Bros Ultimate.jpg",
+    "duration": "3:49"
+  },
+  {
+    "id": "116",
+    "title": "Little Dark Age",
+    "artist": "MGMT",
+    "url": "songs/Little%20Dark%20Age%20-%20MGMT.mp3",
+    "cover": "covers/Little Dark Age.jpg",
+    "duration": "5:12"
+  },
+  {
+    "id": "117",
+    "title": "Loafers",
+    "artist": "BoyWithUke",
+    "url": "songs/Loafers%20-%20BoyWithUke.mp3",
+    "cover": "covers/Loafers.jpg",
+    "duration": "3:36"
+  },
+  {
+    "id": "118",
+    "title": "Long Drives",
+    "artist": "BoyWithUke",
+    "url": "songs/Long%20Drives%20-%20BoyWithUke.mp3",
+    "cover": "covers/Long Drives.jpg",
+    "duration": "3:04"
+  },
+  {
+    "id": "119",
+    "title": "Lost The Game",
+    "artist": "Two Feet",
+    "url": "songs/Lost%20The%20Game%20-%20Two%20Feet.mp3",
+    "cover": "covers/Lost The Game.jpg",
+    "duration": "2:52"
+  },
+  {
+    "id": "120",
+    "title": "Lucid Dreams",
+    "artist": "Juice WRLD",
+    "url": "songs/Lucid%20Dreams%20-%20Juice%20WRLD.mp3",
+    "cover": "covers/Lucid Dreams.jpg",
+    "duration": "4:10"
+  },
+  {
+    "id": "121",
+    "title": "MEGALOVANIA",
+    "artist": "Toby Fox",
+    "url": "songs/MEGALOVANIA%20-%20Toby%20Fox.mp3",
+    "cover": "covers/MEGALOVANIA.jpg",
+    "duration": "2:36"
+  },
+  {
+    "id": "122",
+    "title": "Maps",
+    "artist": "Maroon 5",
+    "url": "songs/Maps%20-%20Maroon%205.mp3",
+    "cover": "covers/Maps.jpg",
+    "duration": "3:09"
+  },
+  {
+    "id": "123",
+    "title": "Mask",
+    "artist": "Dream",
+    "url": "songs/Mask%20-%20Dream.mp3",
+    "cover": "covers/Mask.jpg",
+    "duration": "2:53"
+  },
+  {
+    "id": "124",
+    "title": "Me And My Broken Heart",
+    "artist": "Rixton",
+    "url": "songs/Me%20And%20My%20Broken%20Heart%20-%20Rixton.mp3",
+    "cover": "covers/Me And My Broken Heart.jpg",
+    "duration": "3:14"
+  },
+  {
+    "id": "125",
+    "title": "Me, Myself & I",
+    "artist": "G-Eazy, Bebe Rexha",
+    "url": "songs/Me%20Myself%20I%20-%20G-EazyBebe%20Rexha.mp3",
+    "cover": "covers/Me Myself  I.jpg",
+    "duration": "4:14"
+  },
+  {
+    "id": "126",
+    "title": "Mirrors",
+    "artist": "Justin Timberlake",
+    "url": "songs/Mirrors%20-%20Justin%20Timberlake.mp3",
+    "cover": "covers/Mirrors.jpg",
+    "duration": "8:05"
+  },
+  {
+    "id": "127",
+    "title": "Mood (feat. iann dior)",
+    "artist": "24kGoldn, iann dior",
+    "url": "songs/Mood%20feat.%20iann%20dior%20-%2024kGoldniann%20dior.mp3",
+    "cover": "covers/Mood feat iann dior.jpg",
+    "duration": "2:30"
+  },
+  {
+    "id": "128",
+    "title": "Mr. Blue Sky",
+    "artist": "Electric Light Orchestra",
+    "url": "songs/Mr.%20Blue%20Sky%20-%20Electric%20Light%20Orchestra.mp3",
+    "cover": "covers/Mr Blue Sky.jpg",
+    "duration": "5:02"
+  },
+  {
+    "id": "129",
+    "title": "Murders",
+    "artist": "Miracle Musical",
+    "url": "songs/Murders%20-%20Miracle%20Musical.mp3",
+    "cover": "covers/Murders.jpg",
+    "duration": "3:43"
+  },
+  {
+    "id": "130",
+    "title": "Negro Y Azul: The Ballad of Heisenberg (From \"Breaking Bad\" TV Series)",
+    "artist": "Los Cuates de Sinaloa",
+    "url": "songs/Negro%20Y%20Azul%20The%20Ballad%20of%20Heisenberg%20From%20Breaking%20Bad%20TV%20Series%20-%20Los%20Cuates%20de%20Sinaloa.mp3",
+    "cover": "covers/Negro Y Azul The Ballad of Heisenberg From Breaking Bad TV Series.jpg",
+    "duration": "3:42"
+  },
+  {
+    "id": "131",
+    "title": "Nether Zombie Pigman Minecraft Rap",
+    "artist": "Dan Bull",
+    "url": "songs/Nether%20Zombie%20Pigman%20Minecraft%20Rap%20-%20Dan%20Bull.mp3",
+    "cover": "covers/Nether Zombie Pigman Minecraft Rap.jpg",
+    "duration": "2:37"
+  },
+  {
+    "id": "132",
+    "title": "Never Be Alone",
+    "artist": "Shadrow",
+    "url": "songs/Never%20Be%20Alone%20-%20Shadrow.mp3",
+    "cover": "covers/Never Be Alone.jpg",
+    "duration": "3:19"
+  },
+  {
+    "id": "133",
+    "title": "Never Gonna Give You Up",
+    "artist": "Rick Astley",
+    "url": "songs/Never%20Gonna%20Give%20You%20Up%20-%20Rick%20Astley.mp3",
+    "cover": "covers/Never Gonna Give You Up.jpg",
+    "duration": "3:33"
+  },
+  {
+    "id": "134",
+    "title": "No Cigar",
+    "artist": "Brennan Story",
+    "url": "songs/No%20Cigar%20-%20Brennan%20Story.mp3",
+    "cover": "covers/No Cigar.jpg",
+    "duration": "2:40"
+  },
+  {
+    "id": "135",
+    "title": "Noot Noot",
+    "artist": "CG5",
+    "url": "songs/Noot%20Noot%20-%20CG5.mp3",
+    "cover": "covers/Noot Noot.jpg",
+    "duration": "1:40"
+  },
+  {
+    "id": "136",
+    "title": "Notion",
+    "artist": "The Rare Occasions",
+    "url": "songs/Notion%20-%20The%20Rare%20Occasions.mp3",
+    "cover": "covers/Notion.jpg",
+    "duration": "3:14"
+  },
+  {
+    "id": "137",
+    "title": "Ooo La La",
+    "artist": "Rozei",
+    "url": "songs/Ooo%20La%20La%20-%20Rozei.mp3",
+    "cover": "covers/Ooo La La.jpg",
+    "duration": "2:52"
+  },
+  {
+    "id": "138",
+    "title": "Pain",
+    "artist": "PinkPantheress",
+    "url": "songs/Pain%20-%20PinkPantheress.mp3",
+    "cover": "covers/Pain.jpg",
+    "duration": "1:31"
+  },
+  {
+    "id": "139",
+    "title": "Payphone",
+    "artist": "Maroon 5, Wiz Khalifa",
+    "url": "songs/Payphone%20-%20Maroon%205Wiz%20Khalifa.mp3",
+    "cover": "covers/Payphone.jpg",
+    "duration": "3:51"
+  },
+  {
+    "id": "140",
+    "title": "Pompeii",
+    "artist": "Bastille",
+    "url": "songs/Pompeii%20-%20Bastille.mp3",
+    "cover": "covers/Pompeii.jpg",
+    "duration": "3:34"
+  },
+  {
+    "id": "141",
+    "title": "Pompeii (But If You Close Your Eyes)",
+    "artist": "When Thieves Run",
+    "url": "songs/Pompeii%20But%20If%20You%20Close%20Your%20Eyes%20-%20When%20Thieves%20Run.mp3",
+    "cover": "covers/Pompeii But If You Close Your Eyes.jpg",
+    "duration": "3:34"
+  },
+  {
+    "id": "142",
+    "title": "Portrait of a Blank Slate",
+    "artist": "Lovejoy",
+    "url": "songs/Portrait%20of%20a%20Blank%20Slate%20-%20Lovejoy.mp3",
+    "cover": "covers/Portrait of a Blank Slate.jpg",
+    "duration": "3:45"
+  },
+  {
+    "id": "143",
+    "title": "Pumped Up Kicks",
+    "artist": "Foster The People",
+    "url": "songs/Pumped%20Up%20Kicks%20-%20Foster%20The%20People.mp3",
+    "cover": "covers/Pumped Up Kicks.jpg",
+    "duration": "4:00"
+  },
+  {
+    "id": "144",
+    "title": "Railroad Track",
+    "artist": "Willy Moon",
+    "url": "songs/Railroad%20Track%20-%20Willy%20Moon.mp3",
+    "cover": "covers/Railroad Track.jpg",
+    "duration": "2:23"
+  },
+  {
+    "id": "145",
+    "title": "Rain",
+    "artist": "Lee",
+    "url": "songs/Rain%20-%20Lee.mp3",
+    "cover": "covers/Rain.jpg",
+    "duration": "3:49"
+  },
+  {
+    "id": "146",
+    "title": "Ransom (with Juice WRLD) - Remix",
+    "artist": "Lil Tecca, Juice WRLD",
+    "url": "songs/Ransom%20with%20Juice%20WRLD%20-%20Remix%20-%20Lil%20TeccaJuice%20WRLD.mp3",
+    "cover": "covers/Ransom with Juice WRLD - Remix.jpg",
+    "duration": "2:51"
+  },
+  {
+    "id": "147",
+    "title": "Razormind",
+    "artist": "Starbreeze Entertainment, Simon Viklund",
+    "url": "songs/Razormind%20-%20Starbreeze%20EntertainmentSimon%20Viklund.mp3",
+    "cover": "covers/Razormind.jpg",
+    "duration": "4:34"
+  },
+  {
+    "id": "148",
+    "title": "Red Right Hand - Peaky Blinders Theme;Flood Remix",
+    "artist": "Nick Cave & The Bad Seeds, Flood",
+    "url": "songs/Red%20Right%20Hand%20-%20Peaky%20Blinders%20ThemeFlood%20Remix%20-%20Nick%20Cave%20The%20Bad%20Seeds%20Flood.mp3",
+    "cover": "covers/Red Right Hand - Peaky Blinders ThemeFlood Remix.jpg",
+    "duration": "6:20"
+  },
+  {
+    "id": "149",
+    "title": "Revenge",
+    "artist": "Captainsparklez, Tryhardninja",
+    "url": "songs/Revenge%20-%20Captainsparklez%20Tryhardninja.mp3",
+    "cover": "covers/Revenge.jpg",
+    "duration": "3:40"
+  },
+  {
+    "id": "150",
+    "title": "Revenge - Remix",
+    "artist": "Tryhardninja, Approaching Nirvana",
+    "url": "songs/Revenge%20-%20Remix%20-%20Tryhardninja%20Approaching%20Nirvana.mp3",
+    "cover": "covers/Revenge - Remix.jpg",
+    "duration": "4:22"
+  },
+  {
+    "id": "151",
+    "title": "Rewrite The Stars",
+    "artist": "James Arthur, Anne-Marie",
+    "url": "songs/Rewrite%20The%20Stars%20-%20James%20Arthur%20Anne-Marie.mp3",
+    "cover": "covers/Rewrite The Stars.jpg",
+    "duration": "3:38"
+  },
+  {
+    "id": "152",
+    "title": "Right Round",
+    "artist": "Flo Rida, Kesha",
+    "url": "songs/Right%20Round%20-%20Flo%20RidaKesha.mp3",
+    "cover": "covers/Right Round.jpg",
+    "duration": "3:27"
+  },
+  {
+    "id": "153",
+    "title": "Rip & Tear",
+    "artist": "Mick Gordon",
+    "url": "songs/Rip%20Tear%20-%20Mick%20Gordon.mp3",
+    "cover": "covers/Rip  Tear.jpg",
+    "duration": "4:17"
+  },
+  {
+    "id": "154",
+    "title": "Roadtrip",
+    "artist": "Dream, PmBata",
+    "url": "songs/Roadtrip%20-%20Dream%20PmBata.mp3",
+    "cover": "covers/Roadtrip.jpg",
+    "duration": "2:14"
+  },
+  {
+    "id": "155",
+    "title": "Rob A Bank",
+    "artist": "Confetti",
+    "url": "songs/Rob%20A%20Bank%20-%20Confetti.mp3",
+    "cover": "covers/Rob A Bank.jpg",
+    "duration": "2:51"
+  },
+  {
+    "id": "156",
+    "title": "Rondando Tu Esquina",
+    "artist": "Julio Jaramillo",
+    "url": "songs/Rondando%20Tu%20Esquina%20-%20Julio%20Jaramillo.mp3",
+    "cover": "covers/Rondando Tu Esquina.jpg",
+    "duration": "2:38"
+  },
+  {
+    "id": "157",
+    "title": "Rush E",
+    "artist": "Sheet Music Boss",
+    "url": "songs/Rush%20E%20-%20Sheet%20Music%20Boss.mp3",
+    "cover": "covers/Rush E.jpg",
+    "duration": "2:57"
+  },
+  {
+    "id": "158",
+    "title": "STAY (with Justin Bieber)",
+    "artist": "The Kid LAROI, Justin Bieber",
+    "url": "songs/STAY%20with%20Justin%20Bieber%20-%20The%20Kid%20LAROI%20Justin%20Bieber.mp3",
+    "cover": "covers/STAY with Justin Bieber.jpg",
+    "duration": "2:37"
+  },
+  {
+    "id": "159",
+    "title": "SUBWAY SURFERS (Main Theme)",
+    "artist": "Subway Surfers",
+    "url": "songs/SUBWAY%20SURFERS%20Main%20Theme%20-%20Subway%20Surfers.mp3",
+    "cover": "covers/SUBWAY SURFERS Main Theme.jpg",
+    "duration": "2:18"
+  },
+  {
+    "id": "160",
+    "title": "Safe And Sound",
+    "artist": "Capital Cities",
+    "url": "songs/Safe%20And%20Sound%20-%20Capital%20Cities.mp3",
+    "cover": "covers/Safe And Sound.jpg",
+    "duration": "3:13"
+  },
+  {
+    "id": "161",
+    "title": "Sahara",
+    "artist": "Hensonn",
+    "url": "songs/Sahara%20-%20Hensonn.mp3",
+    "cover": "covers/Sahara.jpg",
+    "duration": "2:51"
+  },
+  {
+    "id": "162",
+    "title": "See You Again (feat. Charlie Puth)",
+    "artist": "Wiz Khalifa, Charlie Puth",
+    "url": "songs/See%20You%20Again%20feat.%20Charlie%20Puth%20-%20Wiz%20KhalifaCharlie%20Puth.mp3",
+    "cover": "covers/See You Again feat Charlie Puth.jpg",
+    "duration": "3:49"
+  },
+  {
+    "id": "163",
+    "title": "September",
+    "artist": "Earth, Wind & Fire",
+    "url": "songs/September%20-%20Earth%20Wind%20Fire.mp3",
+    "cover": "covers/September.jpg",
+    "duration": "3:35"
+  },
+  {
+    "id": "164",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "url": "songs/Shape%20of%20You%20-%20Ed%20Sheeran.mp3",
+    "cover": "covers/Shape of You.jpg",
+    "duration": "3:55"
+  },
+  {
+    "id": "165",
+    "title": "Sharks",
+    "artist": "Imagine Dragons",
+    "url": "songs/Sharks%20-%20Imagine%20Dragons.mp3",
+    "cover": "covers/Sharks.jpg",
+    "duration": "3:15"
+  },
+  {
+    "id": "166",
+    "title": "Side To Side",
+    "artist": "Ariana Grande, Nicki Minaj",
+    "url": "songs/Side%20To%20Side%20-%20Ariana%20GrandeNicki%20Minaj.mp3",
+    "cover": "covers/Side To Side.jpg",
+    "duration": "3:46"
+  },
+  {
+    "id": "167",
+    "title": "Solo",
+    "artist": "Prismo",
+    "url": "songs/Solo%20-%20Prismo.mp3",
+    "cover": "covers/Solo.jpg",
+    "duration": "3:03"
+  },
+  {
+    "id": "168",
+    "title": "Sports",
+    "artist": "Beach Bunny",
+    "url": "songs/Sports%20-%20Beach%20Bunny.mp3",
+    "cover": "covers/Sports.jpg",
+    "duration": "2:44"
+  },
+  {
+    "id": "169",
+    "title": "Stay",
+    "artist": "iamjakehill",
+    "url": "songs/Stay%20-%20iamjakehill.mp3",
+    "cover": "covers/Stay.jpg",
+    "duration": "3:05"
+  },
+  {
+    "id": "170",
+    "title": "Stay Too Long - Pendulum Remix",
+    "artist": "Plan B, Pendulum",
+    "url": "songs/Stay%20Too%20Long%20-%20Pendulum%20Remix%20-%20Plan%20BPendulum.mp3",
+    "cover": "covers/Stay Too Long - Pendulum Remix.jpg",
+    "duration": "4:08"
+  },
+  {
+    "id": "171",
+    "title": "Stereo Hearts (feat. Adam Levine)",
+    "artist": "Gym Class Heroes, Adam Levine",
+    "url": "songs/Stereo%20Hearts%20feat.%20Adam%20Levine%20-%20Gym%20Class%20HeroesAdam%20Levine.mp3",
+    "cover": "covers/Stereo Hearts feat Adam Levine.jpg",
+    "duration": "3:36"
+  },
+  {
+    "id": "172",
+    "title": "Stressed Out",
+    "artist": "Twenty One Pilots",
+    "url": "songs/Stressed%20Out%20-%20Twenty%20One%20Pilots.mp3",
+    "cover": "covers/Stressed Out.jpg",
+    "duration": "3:22"
+  },
+  {
+    "id": "173",
+    "title": "SugarCrash!",
+    "artist": "ElyOtto",
+    "url": "songs/SugarCrash%20-%20ElyOtto.mp3",
+    "cover": "covers/SugarCrash.jpg",
+    "duration": "1:20"
+  },
+  {
+    "id": "174",
+    "title": "Sunflower - Spider-Man: Into the Spider-Verse",
+    "artist": "Post Malone, Swae Lee",
+    "url": "songs/Sunflower%20-%20Spider-Man%20Into%20the%20Spider-Verse%20-%20Post%20MaloneSwae%20Lee.mp3",
+    "cover": "covers/Sunflower - Spider-Man Into the Spider-Verse.jpg",
+    "duration": "2:41"
+  },
+  {
+    "id": "175",
+    "title": "Super Smash Bros Brawl Drill Beat (Life Ain't Fair)",
+    "artist": "Shae OT",
+    "url": "songs/Super%20Smash%20Bros%20Brawl%20Drill%20Beat%20Life%20Aint%20Fair%20-%20Shae%20OT.mp3",
+    "cover": "covers/Super Smash Bros Brawl Drill Beat Life Aint Fair.jpg",
+    "duration": "3:13"
+  },
+  {
+    "id": "176",
+    "title": "Superheroes",
+    "artist": "The Script",
+    "url": "songs/Superheroes%20-%20The%20Script.mp3",
+    "cover": "covers/Superheroes.jpg",
+    "duration": "4:03"
+  },
+  {
+    "id": "177",
+    "title": "Take on Me",
+    "artist": "a-ha",
+    "url": "songs/Take%20on%20Me%20-%20a-ha.mp3",
+    "cover": "covers/Take on Me.jpg",
+    "duration": "3:48"
+  },
+  {
+    "id": "178",
+    "title": "Talking Body",
+    "artist": "Tove Lo",
+    "url": "songs/Talking%20Body%20-%20Tove%20Lo.mp3",
+    "cover": "covers/Talking Body.jpg",
+    "duration": "3:58"
+  },
+  {
+    "id": "179",
+    "title": "Temperature",
+    "artist": "Sean Paul",
+    "url": "songs/Temperature%20-%20Sean%20Paul.mp3",
+    "cover": "covers/Temperature.jpg",
+    "duration": "3:44"
+  },
+  {
+    "id": "180",
+    "title": "The Adults Are Talking",
+    "artist": "The Strokes",
+    "url": "songs/The%20Adults%20Are%20Talking%20-%20The%20Strokes.mp3",
+    "cover": "covers/The Adults Are Talking.jpg",
+    "duration": "5:10"
+  },
+  {
+    "id": "181",
+    "title": "The Arch-Illager",
+    "artist": "Dan Bull",
+    "url": "songs/The%20Arch-Illager%20-%20Dan%20Bull.mp3",
+    "cover": "covers/The Arch-Illager.jpg",
+    "duration": "3:36"
+  },
+  {
+    "id": "182",
+    "title": "The Chain",
+    "artist": "Fleetwood Mac",
+    "url": "songs/The%20Chain%20-%20Fleetwood%20Mac.mp3",
+    "cover": "covers/The Chain.jpg",
+    "duration": "4:31"
+  },
+  {
+    "id": "183",
+    "title": "The Lazy Song",
+    "artist": "Bruno Mars",
+    "url": "songs/The%20Lazy%20Song%20-%20Bruno%20Mars.mp3",
+    "cover": "covers/The Lazy Song.jpg",
+    "duration": "3:19"
+  },
+  {
+    "id": "184",
+    "title": "The Mystic",
+    "artist": "Adam Jensen",
+    "url": "songs/The%20Mystic%20-%20Adam%20Jensen.mp3",
+    "cover": "covers/The Mystic.jpg",
+    "duration": "3:09"
+  },
+  {
+    "id": "185",
+    "title": "The Nights",
+    "artist": "Avicii",
+    "url": "songs/The%20Nights%20-%20Avicii.mp3",
+    "cover": "covers/The Nights.jpg",
+    "duration": "2:55"
+  },
+  {
+    "id": "186",
+    "title": "The Search - Edit",
+    "artist": "NF",
+    "url": "songs/The%20Search%20-%20Edit%20-%20NF.mp3",
+    "cover": "covers/The Search - Edit.jpg",
+    "duration": "3:17"
+  },
+  {
+    "id": "187",
+    "title": "The Search",
+    "artist": "NF",
+    "url": "songs/The%20Search%20-%20NF.mp3",
+    "cover": "covers/The Search.jpg",
+    "duration": "3:17"
+  },
+  {
+    "id": "188",
+    "title": "The Way Life Goes (feat. Oh Wonder)",
+    "artist": "Lil Uzi Vert, Oh Wonder",
+    "url": "songs/The%20Way%20Life%20Goes%20feat.%20Oh%20Wonder%20-%20Lil%20Uzi%20VertOh%20Wonder.mp3",
+    "cover": "covers/The Way Life Goes feat Oh Wonder.jpg",
+    "duration": "3:41"
+  },
+  {
+    "id": "189",
+    "title": "Therefore I Am",
+    "artist": "Billie Eilish",
+    "url": "songs/Therefore%20I%20Am%20-%20Billie%20Eilish.mp3",
+    "cover": "covers/Therefore I Am.jpg",
+    "duration": "2:53"
+  },
+  {
+    "id": "190",
+    "title": "This Feeling",
+    "artist": "The Chainsmokers, Kelsea Ballerini",
+    "url": "songs/This%20Feeling%20-%20The%20ChainsmokersKelsea%20Ballerini.mp3",
+    "cover": "covers/This Feeling.jpg",
+    "duration": "3:16"
+  },
+  {
+    "id": "191",
+    "title": "Time in a Bottle",
+    "artist": "Jim Croce",
+    "url": "songs/Time%20in%20a%20Bottle%20-%20Jim%20Croce.mp3",
+    "cover": "covers/Time in a Bottle.jpg",
+    "duration": "2:26"
+  },
+  {
+    "id": "192",
+    "title": "To the Bone",
+    "artist": "JT Music",
+    "url": "songs/To%20the%20Bone%20-%20JT%20Music.mp3",
+    "cover": "covers/To the Bone.jpg",
+    "duration": "4:53"
+  },
+  {
+    "id": "193",
+    "title": "Tokyo Drift (Fast & Furious) - From \"The Fast And The Furious: Tokyo Drift\" Soundtrack",
+    "artist": "Teriyaki Boyz",
+    "url": "songs/Tokyo%20Drift%20Fast%20Furious%20-%20From%20The%20Fast%20And%20The%20Furious%20Tokyo%20Drift%20Soundtrack%20-%20Teriyaki%20Boyz.mp3",
+    "cover": "covers/Tokyo Drift Fast  Furious - From The Fast And The Furious Tokyo Drift Soundtrack.jpg",
+    "duration": "4:15"
+  },
+  {
+    "id": "194",
+    "title": "Tous les mêmes",
+    "artist": "Stromae",
+    "url": "songs/Tous%20les%20mmes%20-%20Stromae.mp3",
+    "cover": "covers/Tous les mêmes.jpg",
+    "duration": "3:31"
+  },
+  {
+    "id": "195",
+    "title": "Toxic",
+    "artist": "BoyWithUke",
+    "url": "songs/Toxic%20-%20BoyWithUke.mp3",
+    "cover": "covers/Toxic.jpg",
+    "duration": "2:51"
+  },
+  {
+    "id": "196",
+    "title": "Trance Music for Racing Game",
+    "artist": "Bobby Cole",
+    "url": "songs/Trance%20Music%20for%20Racing%20Game%20-%20Bobby%20Cole.mp3",
+    "cover": "covers/Trance Music for Racing Game.jpg",
+    "duration": "5:19"
+  },
+  {
+    "id": "197",
+    "title": "Trap Anthem",
+    "artist": "MC Virgins, Yun Head",
+    "url": "songs/Trap%20Anthem%20-%20MC%20Virgins%20Yun%20Head.mp3",
+    "cover": "covers/Trap Anthem.jpg",
+    "duration": "2:13"
+  },
+  {
+    "id": "198",
+    "title": "Судно (Борис Рыжий)",
+    "artist": "Molchat Doma",
+    "url": "songs/Unknown%20-%20Molchat%20Doma.mp3",
+    "cover": "covers/Судно Борис Рыжий.jpg",
+    "duration": "2:29"
+  },
+  {
+    "id": "199",
+    "title": "Virginity Syndrome",
+    "artist": "ovg!",
+    "url": "songs/Virginity%20Syndrome%20-%20ovg.mp3",
+    "cover": "covers/Virginity Syndrome.jpg",
+    "duration": "2:24"
+  },
+  {
+    "id": "200",
+    "title": "Waiting For Love",
+    "artist": "Avicii",
+    "url": "songs/Waiting%20For%20Love%20-%20Avicii.mp3",
+    "cover": "covers/Waiting For Love.jpg",
+    "duration": "3:51"
+  },
+  {
+    "id": "201",
+    "title": "Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground)",
+    "artist": "Shakira, Freshlyground",
+    "url": "songs/Waka%20Waka%20This%20Time%20for%20Africa%20The%20Official%202010%20FIFA%20World%20Cup%20TM%20Song%20feat.%20Freshlyground%20-%20Shakira%20Freshlyground.mp3",
+    "cover": "covers/Waka Waka This Time for Africa The Official 2010 FIFA World Cup TM Song feat Freshlyground.jpg",
+    "duration": "3:19"
+  },
+  {
+    "id": "202",
+    "title": "Wake Me Up",
+    "artist": "Avicii",
+    "url": "songs/Wake%20Me%20Up%20-%20Avicii.mp3",
+    "cover": "covers/Wake Me Up.jpg",
+    "duration": "4:11"
+  },
+  {
+    "id": "203",
+    "title": "We Are Young (feat. Janelle Monáe)",
+    "artist": "fun., Janelle Monáe",
+    "url": "songs/We%20Are%20Young%20feat.%20Janelle%20Mone%20-%20fun.%20Janelle%20Mone.mp3",
+    "cover": "covers/We Are Young feat Janelle Monáe.jpg",
+    "duration": "4:12"
+  },
+  {
+    "id": "204",
+    "title": "We Will Rock You - Remastered 2011",
+    "artist": "Queen",
+    "url": "songs/We%20Will%20Rock%20You%20-%20Remastered%202011%20-%20Queen.mp3",
+    "cover": "covers/We Will Rock You - Remastered 2011.jpg",
+    "duration": "2:02"
+  },
+  {
+    "id": "205",
+    "title": "Welcome to The Internet",
+    "artist": "Bo Burnham",
+    "url": "songs/Welcome%20to%20The%20Internet%20-%20Bo%20Burnham.mp3",
+    "cover": "covers/Welcome to The Internet.jpg",
+    "duration": "4:40"
+  },
+  {
+    "id": "206",
+    "title": "Wellerman - Sea Shanty",
+    "artist": "Nathan Evans",
+    "url": "songs/Wellerman%20-%20Sea%20Shanty%20-%20Nathan%20Evans.mp3",
+    "cover": "covers/Wellerman - Sea Shanty.jpg",
+    "duration": "2:35"
+  },
+  {
+    "id": "207",
+    "title": "When I Was Your Man",
+    "artist": "Bruno Mars",
+    "url": "songs/When%20I%20Was%20Your%20Man%20-%20Bruno%20Mars.mp3",
+    "cover": "covers/When I Was Your Man.jpg",
+    "duration": "3:34"
+  },
+  {
+    "id": "208",
+    "title": "Wild Ones (feat. Sia)",
+    "artist": "Flo Rida, Sia",
+    "url": "songs/Wild%20Ones%20feat.%20Sia%20-%20Flo%20RidaSia.mp3",
+    "cover": "covers/Wild Ones feat Sia.jpg",
+    "duration": "3:54"
+  },
+  {
+    "id": "209",
+    "title": "World's Smallest Violin",
+    "artist": "AJR",
+    "url": "songs/Worlds%20Smallest%20Violin%20-%20AJR.mp3",
+    "cover": "covers/Worlds Smallest Violin.jpg",
+    "duration": "3:00"
+  },
+  {
+    "id": "210",
+    "title": "XXXKIRBY",
+    "artist": "Softwilly, Yung Kage, Yumi",
+    "url": "songs/XXXKIRBY%20-%20SoftwillyYung%20KageYumi.mp3",
+    "cover": "covers/XXXKIRBY.jpg",
+    "duration": "4:09"
+  },
+  {
+    "id": "211",
+    "title": "Young Dumb & Broke",
+    "artist": "Khalid",
+    "url": "songs/Young%20Dumb%20Broke%20-%20Khalid.mp3",
+    "cover": "covers/Young Dumb  Broke.jpg",
+    "duration": "3:24"
+  },
+  {
+    "id": "212",
+    "title": "Youngblood",
+    "artist": "5 Seconds of Summer",
+    "url": "songs/Youngblood%20-%205%20Seconds%20of%20Summer.mp3",
+    "cover": "covers/Youngblood.jpg",
+    "duration": "3:23"
+  },
+  {
+    "id": "213",
+    "title": "You're Special! - Fallout 4 Song",
+    "artist": "Dan Bull",
+    "url": "songs/Youre%20Special%20-%20Fallout%204%20Song%20-%20Dan%20Bull.mp3",
+    "cover": "covers/Youre Special - Fallout 4 Song.jpg",
+    "duration": "4:16"
+  },
+  {
+    "id": "214",
+    "title": "agoraphobic",
+    "artist": "CORPSE",
+    "url": "songs/agoraphobic%20-%20CORPSE.mp3",
+    "cover": "covers/agoraphobic.jpg",
+    "duration": "2:09"
+  },
+  {
+    "id": "215",
+    "title": "bad guy",
+    "artist": "Billie Eilish",
+    "url": "songs/bad%20guy%20-%20Billie%20Eilish.mp3",
+    "cover": "covers/bad guy.jpg",
+    "duration": "3:14"
+  },
+  {
+    "id": "216",
+    "title": "death bed (coffee for your head)",
+    "artist": "Powfu, beabadoobee",
+    "url": "songs/death%20bed%20coffee%20for%20your%20head%20-%20Powfubeabadoobee.mp3",
+    "cover": "covers/death bed coffee for your head.jpg",
+    "duration": "2:53"
+  },
+  {
+    "id": "217",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "url": "songs/drivers%20license%20-%20Olivia%20Rodrigo.mp3",
+    "cover": "covers/drivers license.jpg",
+    "duration": "4:02"
+  },
+  {
+    "id": "218",
+    "title": "everything sucks",
+    "artist": "vaultboy",
+    "url": "songs/everything%20sucks%20-%20vaultboy.mp3",
+    "cover": "covers/everything sucks.jpg",
+    "duration": "1:55"
+  },
+  {
+    "id": "219",
+    "title": "fuck, i'm lonely",
+    "artist": "LAUV, Anne-Marie",
+    "url": "songs/fuck%20im%20lonely%20-%20LAUVAnne-Marie.mp3",
+    "cover": "covers/fuck im lonely.jpg",
+    "duration": "3:15"
+  },
+  {
+    "id": "220",
+    "title": "hey! - Spotify Singles",
+    "artist": "Unusual Demont",
+    "url": "songs/hey%20-%20Spotify%20Singles%20-%20Unusual%20Demont.mp3",
+    "cover": "covers/hey - Spotify Singles.jpg",
+    "duration": "2:15"
+  },
+  {
+    "id": "221",
+    "title": "hot girl bummer",
+    "artist": "blackbear",
+    "url": "songs/hot%20girl%20bummer%20-%20blackbear.mp3",
+    "cover": "covers/hot girl bummer.jpg",
+    "duration": "3:08"
+  },
+  {
+    "id": "222",
+    "title": "otherside",
+    "artist": "Lena Raine, Minecraft",
+    "url": "songs/otherside%20-%20Lena%20Raine%20Minecraft.mp3",
+    "cover": "covers/otherside.jpg",
+    "duration": "3:15"
+  },
+  {
+    "id": "223",
+    "title": "queen of broken hearts",
+    "artist": "blackbear",
+    "url": "songs/queen%20of%20broken%20hearts%20-%20blackbear.mp3",
+    "cover": "covers/queen of broken hearts.jpg",
+    "duration": "2:51"
+  },
+  {
+    "id": "224",
+    "title": "sans.",
+    "artist": "Toby Fox",
+    "url": "songs/sans.%20-%20Toby%20Fox.mp3",
+    "cover": "covers/sans.jpg",
+    "duration": "0:50"
+  },
+  {
+    "id": "225",
+    "title": "subway surfers drill",
+    "artist": "javveyprod",
+    "url": "songs/subway%20surfers%20drill%20-%20javveyprod.mp3",
+    "cover": "covers/subway surfers drill.jpg",
+    "duration": "2:56"
+  },
+  {
+    "id": "226",
+    "title": "why did the chicken cross the road?",
+    "artist": "CG5",
+    "url": "songs/why%20did%20the%20chicken%20cross%20the%20road%20-%20CG5.mp3",
+    "cover": "covers/why did the chicken cross the road.jpg",
+    "duration": "2:15"
   }
 ]

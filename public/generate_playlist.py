@@ -150,7 +150,8 @@ def main():
                 filepath = os.path.join(root, file)
                 # URL encode the filepath for browser compatibility (spaces -> %20, etc)
                 # Ensure slashes are preserved
-                encoded_url = f"songs/{urllib.parse.quote(file)}"
+                relative_path = os.path.relpath(filepath, start=os.path.dirname(songs_dir))
+                encoded_url = urllib.parse.quote(relative_path.replace('\\', '/'))
                 
                 print(f"Processing: {file} ...")
                 info = get_track_info(filepath, file)
