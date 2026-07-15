@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Web Music Player</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Inter for premium typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app-container" id="app">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <i data-lucide="music" class="brand-icon"></i>
+        <span>Spotify SPA</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active">
+          <i data-lucide="home"></i>
+          <span>Home</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i data-lucide="search"></i>
+          <span>Search</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i data-lucide="library"></i>
+          <span>Your Library</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-playlists">
+        <p class="playlist-section-title">PLAYLISTS</p>
+        <div class="playlist-create">
+          <i data-lucide="plus-square"></i>
+          <span>Create Playlist</span>
+        </div>
+        <div class="playlist-liked">
+          <i data-lucide="heart"></i>
+          <span>Liked Songs</span>
+        </div>
+      </div>
+
+      <div class="sidebar-divider"></div>
+
+      <!-- Quick List of Tracks in Sidebar -->
+      <div class="sidebar-track-list" id="sidebar-tracks">
+        <!-- Will be dynamically populated with tracks -->
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Top Navigation bar -->
+      <header class="top-nav">
+        <div class="history-buttons">
+          <button class="nav-btn" disabled><i data-lucide="chevron-left"></i></button>
+          <button class="nav-btn" disabled><i data-lucide="chevron-right"></i></button>
+        </div>
+        <div class="user-profile">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=100&auto=format&fit=crop" alt="Profile" class="avatar">
+          <span>Premium User</span>
+        </div>
+      </header>
+
+      <!-- Dynamic Playlist Banner -->
+      <section class="playlist-banner">
+        <div class="banner-cover" id="banner-cover-img">
+          <!-- Populated by JS -->
+          <i data-lucide="music" class="banner-placeholder-icon"></i>
+        </div>
+        <div class="banner-info">
+          <span class="banner-type">PLAYLIST</span>
+          <h1 id="banner-title">Spotify Featured Mix</h1>
+          <p class="banner-description" id="banner-description">Your ultimate ambient and groove compilation. Handcrafted for focusing and relaxing.</p>
+          <div class="banner-meta">
+            <span class="meta-author">Spotify SPA</span>
+            <span class="meta-dot"></span>
+            <span class="meta-songs-count" id="meta-songs-count">0 songs</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Playlist Action Bar -->
+      <section class="action-bar">
+        <button class="play-hero-btn" id="hero-play-btn">
+          <i data-lucide="play" class="btn-icon-play"></i>
+        </button>
+        <button class="action-icon-btn active" id="favorite-btn"><i data-lucide="heart"></i></button>
+        <button class="action-icon-btn"><i data-lucide="download"></i></button>
+        <button class="action-icon-btn"><i data-lucide="more-horizontal"></i></button>
+      </section>
+
+      <!-- Track List Table -->
+      <section class="track-list-container">
+        <table class="track-table">
+          <thead>
+            <tr>
+              <th class="col-num">#</th>
+              <th class="col-title">Title</th>
+              <th class="col-artist">Artist</th>
+              <th class="col-duration"><i data-lucide="clock"></i></th>
+            </tr>
+          </thead>
+          <tbody id="playlist-table-body">
+            <!-- Will be dynamically populated with tracks -->
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <!-- Bottom Player Control Bar -->
+    <footer class="player-bar">
+      <!-- Left side: Current Track Info -->
+      <div class="player-track-info">
+        <div class="player-cover">
+          <img src="" alt="" id="player-cover-img" class="hidden">
+          <div class="player-cover-placeholder" id="player-cover-placeholder">
+            <i data-lucide="music"></i>
+          </div>
+        </div>
+        <div class="track-details">
+          <div class="track-title" id="player-track-title">Not Playing</div>
+          <div class="track-artist" id="player-track-artist">Select a song</div>
+        </div>
+        <button class="track-like-btn" id="track-like-toggle">
+          <i data-lucide="heart"></i>
+        </button>
+      </div>
+
+      <!-- Center side: Player Controls -->
+      <div class="player-controls">
+        <div class="control-buttons">
+          <button class="control-btn" id="shuffle-btn" title="Shuffle"><i data-lucide="shuffle"></i></button>
+          <button class="control-btn" id="prev-btn" title="Previous"><i data-lucide="skip-back"></i></button>
+          <button class="play-pause-btn" id="play-pause-btn" title="Play"><i data-lucide="play"></i></button>
+          <button class="control-btn" id="next-btn" title="Next"><i data-lucide="skip-forward"></i></button>
+          <button class="control-btn" id="repeat-btn" title="Repeat"><i data-lucide="repeat"></i></button>
+        </div>
+
+        <div class="progress-container">
+          <span class="time-display" id="current-time">0:00</span>
+          <div class="seek-bar-wrapper">
+            <input type="range" class="seek-bar" id="seek-bar" min="0" max="100" value="0">
+            <div class="progress-fill" id="seek-progress-fill"></div>
+          </div>
+          <span class="time-display" id="total-duration">0:00</span>
+        </div>
+      </div>
+
+      <!-- Right side: Volume and Utility Controls -->
+      <div class="player-utilities">
+        <button class="util-btn" id="lyrics-btn" title="Lyrics"><i data-lucide="mic-2"></i></button>
+        <button class="util-btn" id="queue-btn" title="Queue"><i data-lucide="list-music"></i></button>
+        <div class="volume-container">
+          <button class="util-btn" id="volume-btn" title="Mute/Unmute"><i data-lucide="volume-2"></i></button>
+          <div class="volume-bar-wrapper">
+            <input type="range" class="volume-bar" id="volume-bar" min="0" max="100" value="80">
+            <div class="progress-fill" id="volume-progress-fill" style="width: 80%;"></div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Audio Element -->
+  <audio id="audio-player"></audio>
+
+  <!-- Javascript File -->
+  <script src="app.js"></script>
+  <script>
+    // Initialize Lucide Icons after DOM loads
+    document.addEventListener("DOMContentLoaded", function() {
+      if (typeof lucide !== 'undefined') {
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>

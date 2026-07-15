@@ -1,0 +1,6 @@
+{
+  "name": "Spotify Web Music Player",
+  "description": "A lightweight, clean Spotify-inspired web music player with play/pause, playlist management, seeking, volume controls, and vanilla HTML/CSS/JS export capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
