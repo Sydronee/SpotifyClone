@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "title": "Summer Breeze",
+    "artist": "SoundHelix",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    "cover": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=300&auto=format&fit=crop",
+    "duration": "6:12"
+  },
+  {
+    "id": "2",
+    "title": "Midnight Groove",
+    "artist": "SoundHelix",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=300&auto=format&fit=crop",
+    "duration": "7:05"
+  },
+  {
+    "id": "3",
+    "title": "Urban Chillout",
+    "artist": "SoundHelix",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    "cover": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=300&auto=format&fit=crop",
+    "duration": "5:44"
+  },
+  {
+    "id": "4",
+    "title": "Retro Waves",
+    "artist": "SoundHelix",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+    "cover": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=300&auto=format&fit=crop",
+    "duration": "5:02"
+  },
+  {
+    "id": "5",
+    "title": "Lofi Sunset",
+    "artist": "SoundHelix",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
+    "cover": "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=300&auto=format&fit=crop",
+    "duration": "5:38"
+  }
+]
